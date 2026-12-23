@@ -2,7 +2,7 @@
 *  A software Engineer and Data Analyst professional with a focus on turning complex data into actionable insights.
 *  Skills: SQL (MySQL), Python (Pandas/NumPy), Power BI, and Web Development.
 *  I’m open to collaborating on open-source Data Science projects or remote Software Engineering role.
-*  Let's connect on [LinkedIn](www.linkedin.com/in/mark-muli-069b7a36a).# Mark-Brian
+*  Let's connect on [LinkedIn](https://linkedin.com/in/mark-muli-069b7a36a).# Mark-Brian
 
 ### Skills and Tools:
 
